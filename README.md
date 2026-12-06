@@ -3,7 +3,7 @@
 Shows a single, dim stats line in Pi 1.8.0 after each supported assistant turn. For a tool turn the line follows its tool results; Pi adds a spacer above the line. Stats are visible in Pi's session history and follow the active branch. They do not add messages, tools, or tokens to the model context. Print and RPC modes do not write new stats.
 
 ```text
-2026-12-03 16:29:12  ⇥581  ⇤280  ▤247K  ◷ 3.6s  77.8/s
+2026-12-03 16:29:12  ⇥581  ⇤280  ▤ 247K  ◷ 3.6s  77.8/s
 ```
 
 Time is the **request start** in your local timezone, not the end of the turn. `⇥` includes input and cache writes when both are reported. When only one is reported, `I` or `W` identifies the available field. `⇤` is output (including any reasoning already counted by the provider), and `▤` is cache read. `K` and `M` are decimal units, rounded to one fractional digit. Duration comes from Pi; output per second is shown only for positive output and durations greater than 100 ms. Missing values are omitted, not displayed as zero. Narrow rows drop complete fields instead of wrapping or clipping them.

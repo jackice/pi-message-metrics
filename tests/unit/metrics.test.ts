@@ -29,7 +29,7 @@ describe("消息统计", () => {
   });
 
   it("显示请求开始本地时间、输入与缓存写入之和、独立缓存读取和每秒速率", () => {
-    expect(row(record)).toEqual(["2026-12-03 16:29:12  ⇥581  ⇤280  ▤247K  ◷ 3.6s  77.8/s"]);
+    expect(row(record)).toEqual(["2026-12-03 16:29:12  ⇥581  ⇤280  ▤ 247K  ◷ 3.6s  77.8/s"]);
     expect(row(record, 160, { ...config, icons: "ascii", showCacheWrite: true })).toEqual([
       "2026-12-03 16:29:12  in581  out280  R247K  W81  time3.6s  rate77.8/s",
     ]);

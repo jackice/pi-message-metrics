@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Keep a space after the cache-read icon so its glyph cannot cover the first digit on terminals that draw `▤` wider than one cell.
+
 ## 0.1.1
 
 - Keep a space after the duration icon so the first digit stays visible when the terminal draws `◷` wider than one cell.

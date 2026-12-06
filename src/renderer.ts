@@ -44,7 +44,7 @@ export function createMetricsComponent(value: unknown, config: MetricsConfig, di
   if (combined) add(`${ascii ? "in" : "⇥"}${formatTokens(sum)}`, PRIORITY.input);
   else if (input !== undefined) add(`I${formatTokens(input)}`, PRIORITY.input);
   if (output !== undefined) add(`${ascii ? "out" : "⇤"}${formatTokens(output)}`, PRIORITY.output);
-  if (cacheRead !== undefined) add(`${ascii ? "R" : "▤"}${formatTokens(cacheRead)}`, PRIORITY.cacheRead);
+  if (cacheRead !== undefined) add(`${ascii ? "R" : "▤ "}${formatTokens(cacheRead)}`, PRIORITY.cacheRead);
   if (cacheWrite !== undefined && (config.showCacheWrite || !combined)) add(`W${formatTokens(cacheWrite)}`, PRIORITY.cacheWrite);
   if (durationMs !== undefined) {
     const observed = durationSource === "observed" ? "~" : "";
