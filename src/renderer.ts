@@ -48,7 +48,7 @@ export function createMetricsComponent(value: unknown, config: MetricsConfig, di
   if (cacheWrite !== undefined && (config.showCacheWrite || !combined)) add(`W${formatTokens(cacheWrite)}`, PRIORITY.cacheWrite);
   if (durationMs !== undefined) {
     const observed = durationSource === "observed" ? "~" : "";
-    add(`${ascii ? "time" : "◷"}${observed}${decimal(durationMs / 1000)}s`, PRIORITY.duration);
+    add(`${ascii ? "time" : "◷ "}${observed}${decimal(durationMs / 1000)}s`, PRIORITY.duration);
     if (durationSource && durationMs > 100 && output !== undefined && output > 0) {
       const rate = output / (durationMs / 1000);
       if (Number.isFinite(rate)) add(`${ascii ? "rate" : ""}${decimal(rate)}/s`, PRIORITY.rate);

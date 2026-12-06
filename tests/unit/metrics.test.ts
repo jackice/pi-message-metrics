@@ -29,7 +29,7 @@ describe("消息统计", () => {
   });
 
   it("显示请求开始本地时间、输入与缓存写入之和、独立缓存读取和每秒速率", () => {
-    expect(row(record)).toEqual(["2026-12-03 16:29:12  ⇥581  ⇤280  ▤247K  ◷3.6s  77.8/s"]);
+    expect(row(record)).toEqual(["2026-12-03 16:29:12  ⇥581  ⇤280  ▤247K  ◷ 3.6s  77.8/s"]);
     expect(row(record, 160, { ...config, icons: "ascii", showCacheWrite: true })).toEqual([
       "2026-12-03 16:29:12  in581  out280  R247K  W81  time3.6s  rate77.8/s",
     ]);
@@ -43,14 +43,14 @@ describe("消息统计", () => {
     expect(row({ ...record, durationMs: 101 })?.[0]).toContain("2772.3/s");
     expect(row({ ...record, durationSource: undefined })?.[0]).not.toContain("/s");
     expect(row({ ...record, output: 0 })?.[0]).not.toContain("/s");
-    expect(row({ ...record, durationSource: "observed" })?.[0]).toContain("◷~3.6s");
+    expect(row({ ...record, durationSource: "observed" })?.[0]).toContain("◷ ~3.6s");
     expect(row({ ...record, durationMs: undefined, durationSource: undefined })?.[0]).not.toMatch(/◷|\/s/);
   });
 
   it("窄屏丢弃较低优先级的完整字段，不增加行", () => {
     expect(row(record, 0)).toEqual([]);
     expect(row(record, 1)).toEqual([]);
-    expect(row(record, 20)).toEqual(["⇥581  ⇤280  ◷3.6s"]);
+    expect(row(record, 20)).toEqual(["⇥581  ⇤280  ◷ 3.6s"]);
     for (const width of [40, 80, 160]) {
       const shown = row(record, width);
       expect(shown).toHaveLength(1);

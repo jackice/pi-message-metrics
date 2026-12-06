@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Keep a space after the duration icon so the first digit stays visible when the terminal draws `◷` wider than one cell.
+
 ## 0.1.0
 
 - Add per-response token counts, Pi request timing, and output rate to the Pi TUI without adding messages to the model context.
