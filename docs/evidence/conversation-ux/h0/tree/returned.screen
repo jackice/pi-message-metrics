@@ -1,0 +1,38 @@
+
+ probe
+
+
+
+ $ printf TOOLPROBE
+
+ TOOLPROBE
+
+ Took 0.0s
+
+
+METRIC123
+
+ FIRSTANSWER
+
+METRIC123
+
+ FINALANSWER
+
+METRIC123
+
+ Navigated to selected point
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+
+────────────────────────────────────────────────────────────────────────────────
+<probe>/work
+↓15 R2.7k W1.4k CH99.2% 1.1%/128k                                          local

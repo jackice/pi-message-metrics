@@ -1,0 +1,1 @@
+F2 PTY observations verified; same-anchor disk retry gate BLOCKED

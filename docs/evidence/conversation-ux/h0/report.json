@@ -1,0 +1,107 @@
+{
+  "pi": "1.8.0",
+  "node": "v25.9.0",
+  "tree": "npm installation; no Git tree",
+  "pi_cli_sha256": "e79626f2dd6f94aa45d30f3fa63cd84319a6eefcd150b353cfaf274366926774",
+  "runtime_sha256": "3f776d3eeba2e13e7a899db7f3b34bb540f6b1cb9b828697b0bf91a2ec613fa1",
+  "lock_sha256": "8f061c0a3326133b262d6a37bc8fe0822db0d824fbe323977e2948dd3cbc90a9",
+  "same_anchor_disk_retry_gate": "BLOCKED",
+  "runs": {
+    "base": {
+      "exit": 0,
+      "width": 80
+    },
+    "other-first": {
+      "exit": 0,
+      "width": 80
+    },
+    "metrics-first": {
+      "exit": 0,
+      "width": 80
+    },
+    "duplicate": {
+      "exit": 0,
+      "width": 80
+    },
+    "repeat": {
+      "exit": 0,
+      "width": 80
+    },
+    "replacement-control": {
+      "exit": 0,
+      "width": 80
+    },
+    "invalid-preview": {
+      "exit": 0,
+      "width": 80
+    },
+    "repair": {
+      "exit": 0,
+      "width": 80
+    },
+    "error": {
+      "exit": 0,
+      "width": 80,
+      "boundary_count": 1
+    },
+    "abort": {
+      "exit": 0,
+      "width": 80,
+      "boundary_count": 1
+    },
+    "rows-seed": {
+      "exit": 0,
+      "width": 80
+    },
+    "rows-80-enabled": {
+      "exit": 0,
+      "width": 80
+    },
+    "rows-80-disabled": {
+      "exit": 0,
+      "width": 80
+    },
+    "rows-80-uninstalled": {
+      "exit": 0,
+      "width": 80
+    },
+    "rows-80": {
+      "answer_to_tail_rows": {
+        "enabled": 7,
+        "disabled": 5,
+        "uninstalled": 5
+      }
+    },
+    "rows-8-enabled": {
+      "exit": 0,
+      "width": 8
+    },
+    "rows-8-disabled": {
+      "exit": 0,
+      "width": 8
+    },
+    "rows-8-uninstalled": {
+      "exit": 0,
+      "width": 8
+    },
+    "rows-8": {
+      "answer_to_tail_rows": {
+        "enabled": 9,
+        "disabled": 8,
+        "uninstalled": 8
+      }
+    },
+    "tree": {
+      "exit": 0,
+      "width": 80
+    },
+    "disk-failure": {
+      "exit": 0,
+      "width": 80,
+      "lost_original_metrics": true,
+      "same_anchor_redelivery": false,
+      "new_turn_recovery": true
+    },
+    "matrix_assertions_passed": true
+  }
+}

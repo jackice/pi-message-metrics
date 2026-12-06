@@ -1,0 +1,38 @@
+   at AgentSession._applyBoundaryDrafts
+ (file://<pi-install>/node_modules/@earendil-work
+ s/pi-coding-agent/dist/bundle/chunks/chunk-F5RK6SS3.js:860:15997)
+   at AgentSession._createBoundaryPreviewManager
+ (file://<pi-install>/node_modules/@earendil-work
+ s/pi-coding-agent/dist/bundle/chunks/chunk-F5RK6SS3.js:860:16629)
+   at AgentSession._buildBoundaryContext
+ (file://<pi-install>/node_modules/@earendil-work
+ s/pi-coding-agent/dist/bundle/chunks/chunk-F5RK6SS3.js:860:16837)
+   at
+ file://<pi-install>/node_modules/@earendil-works
+ /pi-coding-agent/dist/bundle/chunks/chunk-F5RK6SS3.js:860:13470
+   at ExtensionRunner.emitBoundary
+ (file://<pi-install>/node_modules/@earendil-work
+ s/pi-coding-agent/dist/bundle/chunks/chunk-F5RK6SS3.js:508:19559)
+   at process.processTicksAndRejections
+ (node:internal/process/task_queues:104:5)
+   at async AgentSession._dispatchTurnEndBoundary
+ (file://<pi-install>/node_modules/@earendil-work
+ s/pi-coding-agent/dist/bundle/chunks/chunk-F5RK6SS3.js:860:13283)
+   at async agent.finishTurn
+ (file://<pi-install>/node_modules/@earendil-work
+ s/pi-coding-agent/dist/bundle/chunks/chunk-F5RK6SS3.js:860:13904)
+   at async runLoop
+ (file://<pi-install>/node_modules/@earendil-work
+ s/pi-coding-agent/dist/bundle/chunks/chunk-F5RK6SS3.js:535:8621)
+
+METRIC123
+
+ FIRSTANSWER
+
+METRIC123
+
+────────────────────────────────────────────────────────────────────────────────
+
+────────────────────────────────────────────────────────────────────────────────
+<probe>/work
+↓12 R1.4k W1.4k CH98.6% 1.1%/128k                                          local

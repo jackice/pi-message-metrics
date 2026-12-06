@@ -1,0 +1,38 @@
+
+ probe
+
+
+ FIRSTDISK
+
+ Error: EISDIR: illegal operation on a directory, open
+ '<probe>/disk-failure
+ '
+ If this looks like a pi bug, use /bug to send a report to the developers.
+
+2026-12-05 19:58:59  ⇥0  ⇤0  ▤0
+
+
+ retry
+
+
+ RETRYDISK
+
+2026-12-05 19:58:59  ⇥11  ⇤3  ▤1.4K
+
+
+
+
+
+
+
+
+
+
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+
+────────────────────────────────────────────────────────────────────────────────
+<probe>/work
+↓6 R1.4k W1.4k CH99.2% 1.1%/128k                                           local

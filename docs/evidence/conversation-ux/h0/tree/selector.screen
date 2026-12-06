@@ -1,0 +1,38 @@
+ FIRSTANSWER
+
+METRIC123
+
+ FINALANSWER
+
+METRIC123
+
+
+────────────────────────────────────────────────────────────────────────────────
+   Session Tree
+  ↑/↓ move · ←/→ page · option+←/→ branch · ctrl+x copy · shift+l label
+  shift+t label time · filters ctrl+d/t/u/l/a · cycle ctrl+o/shift+ctrl+o
+  Type to search:
+────────────────────────────────────────────────────────────────────────────────
+
+  • [model: local]
+  • [thinking: off]
+  • [system]
+  • user: probe
+  • [bash: printf TOOLPROBE]
+  • [custom: f2.other.a]
+  • [custom: f2.other.b]
+  • [custom: jackice.message-metrics.v1]
+  • assistant: FIRSTANSWER
+  • [custom: f2.other.a]
+  • [custom: f2.other.b]
+  • [f2.continuation]: LOCALFOLLOWUP
+  • [custom: jackice.message-metrics.v1]
+  • assistant: FINALANSWER
+  • [custom: f2.other.a]
+  • [custom: f2.other.b]
+› • [custom: jackice.message-metrics.v1]
+  (17/17) [all]
+
+────────────────────────────────────────────────────────────────────────────────
+<probe>/work
+↓15 R2.7k W1.4k CH99.2% 1.1%/128k                                          local
