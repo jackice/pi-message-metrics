@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0
+
+- Show cache read as `↺` and cache write as `↻` instead of `▤` and `W`, and put one space after every icon so the row keeps an even rhythm on terminals that draw some glyphs wider than one cell.
+
 ## 0.1.4
 
 - Correct the package repository URL after the GitHub repository rename.
