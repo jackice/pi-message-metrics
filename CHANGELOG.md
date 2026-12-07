@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4
+
+- Correct the package repository URL after the GitHub repository rename.
+
 ## 0.1.3
 
 - Align the stats row's horizontal margins with Pi's `outputPad` setting instead of rendering flush to the conversation edge.
