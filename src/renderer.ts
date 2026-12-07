@@ -41,17 +41,17 @@ export function createMetricsComponent(value: unknown, config: MetricsConfig, di
 
   const sum = input !== undefined && cacheWrite !== undefined ? input + cacheWrite : NaN;
   const combined = Number.isFinite(sum);
-  if (combined) add(`${ascii ? "in" : "⇥"}${formatTokens(sum)}`, PRIORITY.input);
-  else if (input !== undefined) add(`I${formatTokens(input)}`, PRIORITY.input);
-  if (output !== undefined) add(`${ascii ? "out" : "⇤"}${formatTokens(output)}`, PRIORITY.output);
-  if (cacheRead !== undefined) add(`${ascii ? "R" : "▤ "}${formatTokens(cacheRead)}`, PRIORITY.cacheRead);
-  if (cacheWrite !== undefined && (config.showCacheWrite || !combined)) add(`W${formatTokens(cacheWrite)}`, PRIORITY.cacheWrite);
+  if (combined) add(`${ascii ? "in" : "⇥"} ${formatTokens(sum)}`, PRIORITY.input);
+  else if (input !== undefined) add(`I ${formatTokens(input)}`, PRIORITY.input);
+  if (output !== undefined) add(`${ascii ? "out" : "⇤"} ${formatTokens(output)}`, PRIORITY.output);
+  if (cacheRead !== undefined) add(`${ascii ? "R" : "↺"} ${formatTokens(cacheRead)}`, PRIORITY.cacheRead);
+  if (cacheWrite !== undefined && (config.showCacheWrite || !combined)) add(`${ascii ? "W" : "↻"} ${formatTokens(cacheWrite)}`, PRIORITY.cacheWrite);
   if (durationMs !== undefined) {
     const observed = durationSource === "observed" ? "~" : "";
-    add(`${ascii ? "time" : "◷ "}${observed}${decimal(durationMs / 1000)}s`, PRIORITY.duration);
+    add(`${ascii ? "time" : "◷"} ${observed}${decimal(durationMs / 1000)}s`, PRIORITY.duration);
     if (durationSource && durationMs > 100 && output !== undefined && output > 0) {
       const rate = output / (durationMs / 1000);
-      if (Number.isFinite(rate)) add(`${ascii ? "rate" : ""}${decimal(rate)}/s`, PRIORITY.rate);
+      if (Number.isFinite(rate)) add(`${ascii ? "rate " : ""}${decimal(rate)}/s`, PRIORITY.rate);
     }
   }
   if (!fields.length) return undefined;
