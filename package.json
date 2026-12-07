@@ -7,7 +7,7 @@
   "author": "jackice",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jackice/pi-message-metrics-.git"
+    "url": "git+https://github.com/jackice/pi-message-metrics.git"
   },
   "main": "./dist/index.js",
   "pi": {
