@@ -47,7 +47,9 @@ class BranchIndex {
 export default function (pi: ExtensionAPI): void {
   const config = loadMetricsConfig(join(getAgentDir(), "pi-message-metrics.json"));
   pi.registerEntryRenderer(METRICS_TYPE, (entry, _options, theme) => {
-    return createMetricsComponent(entry.data, config, (text) => theme.fg("dim", text));
+    // 自定义条目的宿主容器不代加 outputPad；重建时现读设置即可跟随 /settings 变更。
+    const outputPad = pi.getSettings().outputPad === 0 ? 0 : 1;
+    return createMetricsComponent(entry.data, config, (text) => theme.fg("dim", text), outputPad);
   });
   if (!config.enabled) return;
 

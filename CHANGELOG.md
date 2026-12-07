@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Align the stats row's horizontal margins with Pi's `outputPad` setting instead of rendering flush to the conversation edge.
+
 ## 0.1.2
 
 - Keep a space after the cache-read icon so its glyph cannot cover the first digit on terminals that draw `▤` wider than one cell.

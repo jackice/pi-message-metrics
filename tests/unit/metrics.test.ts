@@ -16,7 +16,8 @@ const record: MessageMetricsV1 = {
   durationMs: 3600,
   durationSource: "host",
 };
-const row = (data: unknown, width = 80, settings = config) => createMetricsComponent(data, settings, (text) => text)?.render(width);
+const row = (data: unknown, width = 80, settings = config, outputPad = 0) =>
+  createMetricsComponent(data, settings, (text) => text, outputPad)?.render(width);
 
 describe("消息统计", () => {
   it("宿主零值保留，非法和缺失字段省略；不保存正文、reasoning 或派生值", () => {
@@ -58,6 +59,18 @@ describe("消息统计", () => {
       expect(shown?.[0]).toContain("⇥581  ⇤280");
     }
     expect(row({ version: 1, messageEntryId: "long", output: Number.MAX_VALUE }, 160)?.[0]).not.toMatch(/Infinity|NaN/);
+  });
+
+  it("左右边距跟随宿主 outputPad，且只应用一次", () => {
+    expect(row(record)).toEqual(["2026-12-03 16:29:12  ⇥581  ⇤280  ▤ 247K  ◷ 3.6s  77.8/s"]);
+    for (const width of [20, 40, 80]) {
+      const line = row(record, width, config, 1)?.[0] ?? "";
+      expect(line.startsWith(" ")).toBe(true);
+      expect(line.startsWith("  ")).toBe(false);
+      expect(displayWidth(line)).toBeLessThanOrEqual(width);
+    }
+    expect(row(record, 80, config, 1)?.[0]).toContain("2026-12-03 16:29:12  ⇥581");
+    expect(row(record, 0, config, 1)).toEqual([]);
   });
 
   it("未知或损坏 schema、不可显示记录与禁用状态不创建组件", () => {

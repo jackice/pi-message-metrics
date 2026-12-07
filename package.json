@@ -1,6 +1,6 @@
 {
   "name": "@jackice/pi-message-metrics",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Per-response token and timing metrics in the Pi conversation view.",
   "type": "module",
   "license": "MIT",

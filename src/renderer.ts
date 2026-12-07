@@ -1,4 +1,4 @@
-import { displayWidth } from "@jackice/pi-ui";
+import { displayWidth, Inset } from "@jackice/pi-ui";
 import type { MetricsConfig } from "./config.js";
 import { decodeMetrics } from "./metrics.js";
 
@@ -29,7 +29,7 @@ function formatTimestamp(value: number): string {
   return `${formattedYear}-${pad(date.getMonth() + 1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}:${pad(date.getSeconds())}`;
 }
 
-export function createMetricsComponent(value: unknown, config: MetricsConfig, dim: (text: string) => string): MetricsComponent | undefined {
+export function createMetricsComponent(value: unknown, config: MetricsConfig, dim: (text: string) => string, outputPad: number): MetricsComponent | undefined {
   if (!config.enabled) return undefined;
   const metrics = decodeMetrics(value);
   if (!metrics) return undefined;
@@ -58,7 +58,7 @@ export function createMetricsComponent(value: unknown, config: MetricsConfig, di
 
   const fullWidth = fields.reduce((width, field) => width + field.columns + GAP.length, -GAP.length);
   const removal = fields.toSorted((a, b) => a.priority - b.priority);
-  return {
+  const content: MetricsComponent = {
     render(width) {
       let remaining = fullWidth;
       let removed = -1;
@@ -74,5 +74,11 @@ export function createMetricsComponent(value: unknown, config: MetricsConfig, di
       return text ? [dim(text)] : EMPTY;
     },
     invalidate() {},
+  };
+  if (outputPad === 0) return content;
+  const inset = new Inset(content, outputPad);
+  return {
+    render: (width) => [...inset.render(width)],
+    invalidate: () => inset.invalidate(),
   };
 }
