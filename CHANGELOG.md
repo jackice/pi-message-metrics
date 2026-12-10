@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Loosen the `@earendil-works/pi-coding-agent` peer range from `1.8.0` to `*` so the extension uses the Pi host that loads it. Pi 1.8.0 stays the development baseline; 1.9.0 is covered by the host-peer smoke.
+
 ## 0.2.0
 
 - Show cache read as `↺` and cache write as `↻` instead of `▤` and `W`, and put one space after every icon so the row keeps an even rhythm on terminals that draw some glyphs wider than one cell.

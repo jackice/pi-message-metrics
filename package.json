@@ -24,7 +24,7 @@
     "@jackice/pi-ui": "^0.10.2"
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "1.8.0"
+    "@earendil-works/pi-coding-agent": "*"
   },
   "devDependencies": {
     "@earendil-works/pi-coding-agent": "1.8.0",

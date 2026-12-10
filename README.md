@@ -1,6 +1,6 @@
 # @jackice/pi-message-metrics
 
-Shows a single, dim stats line in Pi 1.8.0 after each supported assistant turn. For a tool turn the line follows its tool results; Pi adds a spacer above the line. Stats are visible in Pi's session history and follow the active branch. They do not add messages, tools, or tokens to the model context. Print and RPC modes do not write new stats.
+Shows a single, dim stats line in the Pi TUI after each supported assistant turn. For a tool turn the line follows its tool results; Pi adds a spacer above the line. Stats are visible in Pi's session history and follow the active branch. They do not add messages, tools, or tokens to the model context. Print and RPC modes do not write new stats.
 
 ```text
 2026-12-03 16:29:12  ⇥ 581  ⇤ 280  ↺ 247K  ◷ 3.6s  77.8/s
@@ -21,5 +21,7 @@ Use `"icons":"ascii"` for ASCII labels. `showCacheWrite` can expose the raw writ
 Stats are written only for an assistant message that Pi has persisted and reported to the extension as a turn boundary. A failed stats write can leave that response without stats; later turns do not backfill it or borrow its metrics. Not all failed or interrupted requests reach a boundary. Switching to a point before its stats entry can also hide that record. Disabling or uninstalling hides the rows without removing their existing UI-only records from the session. There is no historical backfill or telemetry.
 
 ## Development
+
+The peer range follows the running Pi host instead of pinning one split install. Release verification covers Pi 1.8.0 and 1.9.0; `npm ci` keeps 1.8.0 as the development baseline.
 
 Run `npm ci`, `npm run typecheck`, `npm test`, and `npm run build`. The extension entry is `dist/index.js`. `npm pack` builds the package; it does not publish it.
