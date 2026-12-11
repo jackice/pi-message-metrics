@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- Depend on `@jackice/pi-ui ^0.11.6` so Pi installations keep one UI copy instead of nesting 0.10.x under the stats row.
+
 ## 0.2.1
 
 - Loosen the `@earendil-works/pi-coding-agent` peer range from `1.8.0` to `*` so the extension uses the Pi host that loads it. Pi 1.8.0 stays the development baseline; 1.9.0 is covered by the host-peer smoke.
